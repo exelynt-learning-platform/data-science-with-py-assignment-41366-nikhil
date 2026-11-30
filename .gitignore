@@ -1,0 +1,11 @@
+# Python cache folders
+__pycache__/
+*.py[cod]
+
+# Downloaded ZIP datasets
+*.zip
+
+# Environment files
+.env
+.env.*
+!.env.example
