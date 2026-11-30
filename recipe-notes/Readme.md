@@ -1,35 +1,39 @@
-# Recipe Notes Project
 
-A simple Python project to store and display
-different recipes and their ingredients.
+# My Recipe Collection
 
-## Recipes Included
-1. Pasta
-2. Sandwich
-3. Tea
+This repository contains three recipes that I can cook.
 
-## How to Run
+## Dishes I Can Cook
 
-Run the following command:
+1. [Vegetable Pulao](vegetable_pulao.txt)
+2. [Paneer Butter Masala](paneer_butter_masala.txt)
+3. [Aloo Paratha](aloo_paratha.txt)
 
-python recipes.py
+## Recipe Descriptions
 
-## Git Practice
+### 1. Vegetable Pulao
+A rice dish prepared with vegetables, spices and aromatic ingredients.
 
-### Git Restore
+Recipe file: `vegetable_pulao.txt`
 
-I edited the recipe file and changed an ingredient.
-After checking the changes using git diff, I used:
+### 2. Paneer Butter Masala
+A popular Indian dish made with paneer cubes in creamy tomato gravy.
 
-git restore recipes.py
+Recipe file: `paneer_butter_masala.txt`
 
-The changes were discarded, and the file
-returned to its previous committed state.
+### 3. Aloo Paratha
+An Indian flatbread stuffed with spiced mashed potatoes.
 
-### Git Revert
+Recipe file: `aloo_paratha.txt`
 
-I created a temporary change and committed it.
-Then I used git revert to undo that commit.
+## Git Commit History
 
-Git created a new commit that reversed the
-previous changes while preserving commit history.
+Output of `git log --oneline`:
+
+PASTE_YOUR_ACTUAL_GIT_LOG_OUTPUT_HERE
+
+## Git Configuration
+
+Output of `git config --list` (name and email only):
+
+PASTE_YOUR_ACTUAL_NAME_AND_EMAIL_HERE
