@@ -30,10 +30,17 @@ Recipe file: `aloo_paratha.txt`
 
 Output of `git log --oneline`:
 
-PASTE_YOUR_ACTUAL_GIT_LOG_OUTPUT_HERE
+42884a4 (HEAD -> assignment/recipes, origin/assignment/recipes, origin/HEAD) vegetable_pulao recipe
+3d783d0 Complete the assigment
+e5a08b3 Update README.md
+a05ea64 Update README with Git history and configuration
+c14c6b3 (main) Add aloo paratha recipe
+9d05d09 Add paneer butter masala recipe
+023ab86 Add vegetable pulao recipe
 
 ## Git Configuration
 
 Output of `git config --list` (name and email only):
 
-PASTE_YOUR_ACTUAL_NAME_AND_EMAIL_HERE
+Nikhil Arora
+aroranikhil1017@gmail.com
